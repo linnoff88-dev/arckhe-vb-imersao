@@ -1,0 +1,23 @@
+[![arckhe-vb-imersao — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vb-imersao/)
+
+# arckhe-vb-imersao — ARCKHÉ AI
+
+Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+
+**URL:** https://linnoff88-dev.github.io/arckhe-vb-imersao/
+
+## Estrutura
+
+| Pasta | Conteúdo |
+|---|---|
+| `curso/` | Conteúdo publicado |
+| `doc/` | Conteúdo publicado |
+
+## Navegação
+
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-vb-imersao/)
+- [Repositório](https://github.com/linnoff88-dev/arckhe-vb-imersao)
+
+---
+
+ARCKHÉ AI · [linnoff88-dev/arckhe-vb-imersao](https://github.com/linnoff88-dev/arckhe-vb-imersao)
