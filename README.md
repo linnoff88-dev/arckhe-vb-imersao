@@ -1,23 +1,23 @@
-[![arckhe-vb-imersao — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vb-imersao/)
-
 # arckhe-vb-imersao — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-vb-imersao](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vb-imersao/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-vb-imersao/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-vb-imersao/](https://linnoff88-dev.github.io/arckhe-vb-imersao/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
+- `curso`
+- `doc`
+- `index.html`
 
-## Navegação
+## Na mesma família (N6)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-vb-imersao/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-vb-imersao)
+Outros projetos do núcleo **N6** — Agentes / Agentic OS (Jarvis, INTELECTO, OpenPCBot, segundo cérebro):
+
+- [loop-r-eng-execucao-longa](https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa/)
+- [agentes-do-zero](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [trabalho-chato-agente](https://linnoff88-dev.github.io/arckhe-trabalho-chato-agente/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-vb-imersao](https://github.com/linnoff88-dev/arckhe-vb-imersao)
+ARCKHÉ AI · [arckhe-vb-imersao](https://github.com/linnoff88-dev/arckhe-vb-imersao)
